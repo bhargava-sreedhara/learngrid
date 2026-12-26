@@ -57,7 +57,7 @@ cd learngrid
 ### 2. Set up the databases
 
 - MongoDB: create a database. Mongoose creates the collections on first use.
-- MySQL: create a database and the employees table. If the repository includes a `schema.sql` file, run it. Otherwise create the table to match the fields used by the Employee API.
+- MySQL: create a mysql database named cms.The repository includes a `schema.sql` file, run it. 
 
 ### 3. Set up the server
 
