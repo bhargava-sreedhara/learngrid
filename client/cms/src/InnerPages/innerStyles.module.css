@@ -1,0 +1,19 @@
+.bread
+{
+    background-color: darkblue;
+    color: white;
+}
+
+.bread h1
+{
+    color: white;
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 30px;
+}
+
+.add_student_carrier
+{
+    box-shadow: 3px 4px 5px 2px rgb(47, 47, 158);
+    padding: 30px;
+}

@@ -1,0 +1,14 @@
+
+.homeGround
+{
+    height: 400px;
+    width: 700px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("./assets/course-management-system.png");
+    background-position: center;
+    background-repeat: no-repeat;
+}

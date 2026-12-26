@@ -1,0 +1,10 @@
+
+.bc-divider
+{
+    --bs-breadcrumb-divider: '>';    
+}
+
+.fwBold
+{
+    font-weight: bold;
+}
