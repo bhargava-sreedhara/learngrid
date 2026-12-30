@@ -39,10 +39,10 @@ A full-stack MERN application that helps an institute manage its courses, studen
 <img src="screenshots/courses-crud.png" alt="Courses Crud View" width="750" />
 
 ### Add Course View
-<img src="add-course-view.png" alt="Add Course View" width="750" />
+<img src="screenshots/add-course-view.png" alt="Add Course View" width="750" />
 
 ### Employees Crud View
-<img src="employees-crud.png" alt="Employees Crud View" width="750" />
+<img src="screenshots/employees-crud.png" alt="Employees Crud View" width="750" />
 
 
 ## Project Structure
