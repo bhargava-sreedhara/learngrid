@@ -29,18 +29,30 @@ A full-stack MERN application that helps an institute manage its courses, studen
 
 ## Screenshots
 
-Add screenshots of the home page, the course list and the student form to a `screenshots` folder, then link them here:
+### Home
+<img src="screenshots/learngrid-home.png" alt="LearnGrid Home" width="750" />
 
-![Home](screenshots/home.png)
-![Courses](screenshots/courses.png)
+### Drop Down Menu
+<img src="screenshots/drow-down-menu.png" alt="Drop Down Menu" width="750" />
+
+### Courses Crud View
+<img src="screenshots/courses-crud.png" alt="Courses Crud View" width="750" />
+
+### Add Course View
+<img src="add-course-view.png" alt="Add Course View" width="750" />
+
+### Employees Crud View
+<img src="employees-crud.png" alt="Employees Crud View" width="750" />
+
 
 ## Project Structure
 
+```
 learngrid/
   client/    React frontend
   server/    Express API, MongoDB models and MySQL connection
   .gitignore
-
+```
 ## Getting Started
 
 ### Prerequisites
@@ -50,14 +62,16 @@ learngrid/
 
 ### 1. Clone the repository
 
+```bash
 git clone https://github.com/bhargava-sreedhara/learngrid.git
 
 cd learngrid
+```
 
 ### 2. Set up the databases
 
-- MongoDB: create a database. Mongoose creates the collections on first use.
-- MySQL: create a mysql database named cms.The repository includes a `schema.sql` file, run it. 
+- MongoDB: Create a database. Mongoose creates the collections on first use.
+- MySQL: Create a mysql database named cms.The repository includes a `schema.sql` file, run it. 
 
 ### 3. Set up the server
 
@@ -67,6 +81,7 @@ npm install
 
 Create a `.env` file in the `server` folder. Use `.env.example` as a template, for example:
 
+```env
 PORT=9001
 
 MONGODB_URI=Mongo DB URI
@@ -80,20 +95,23 @@ DB_PASSWORD=MySql Password
 DB_NAME=MySql DB Name
 
 DB_PORT=MySql Port
+```
 
-Start the server:
+Start the server (the `start` script runs `nodemon server.js`):
 
+```bash
 npm start
-
-( start set to be nodemon server.js )
+```
 
 ### 4. Set up the client
 
+```bash
 cd ../client/cms
 npm install
 npm run dev
+```
 
-Make sure the server is running first.
+The client expects the API at the URL configured in the project (`VITE_BASE_API_URL`), so make sure the server is running.
 
 ## Author
 
